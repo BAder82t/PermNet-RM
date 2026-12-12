@@ -140,6 +140,13 @@ Plain-English summary: <https://vaultbytes.com/research-permnet-rm>
 }
 ```
 
+## Related VaultBytes projects
+
+- [kem-cct-matrix](https://github.com/BAder82t/kem-cct-matrix): how clang's x86 cmov-converter turns constant-time HQC-128 code into secret-dependent branches.
+- [fhe-attack-replay](https://github.com/BAder82t/fhe-attack-replay): replays published FHE attacks against your library and parameters, as a CI gate.
+
+All projects are listed in the [VaultBytes open-source index](https://github.com/BAder82t/vaultbytes-oss).
+
 ## License
 
 MIT

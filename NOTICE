@@ -1,0 +1,6 @@
+PermNet-RM
+Copyright (c) 2026 VaultBytes Innovations Ltd
+
+The code in this repository is under the MIT licence in LICENSE, except
+elmo/elmoasmfunctions.s, which is from ELMO, is copyright (c) 2016 The
+University of Bristol, and keeps the licence stated in its own header.
